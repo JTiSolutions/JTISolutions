@@ -48,32 +48,19 @@ flowchart TB
 
   subgraph Fleet [Specialist bots]
     direction TB
-    subgraph row1 [ ]
-      direction LR
-      Est["Construction Estimator"]
-      Coord["Project Coordinator"]
-      Leads["Lead / Client Manager"]
-      Pay["Payroll / Time"]
-    end
-    subgraph row2 [ ]
-      direction LR
-      Ven["Vendor Accounts & Bills"]
-      Fil["Billing / File Org"]
-      Eq["Vehicle / Equipment"]
-      TC["TenantCloud"]
-    end
-    subgraph row3 [ ]
-      direction LR
-      Comp["Rental Compliance / Records"]
-      Acq["Property Acquisitions"]
-      Buy["Marketplace Buyer"]
-      Soc["Social Media / X Manager"]
-    end
+    Est["Construction Estimator"]
+    Coord["Project Coordinator"]
+    Leads["Lead / Client Manager"]
+    Pay["Payroll / Time"]
+    Ven["Vendor Accounts & Bills"]
+    Fil["Billing / File Org"]
+    Eq["Vehicle / Equipment"]
+    TC["TenantCloud"]
+    Comp["Rental Compliance / Records"]
+    Acq["Property Acquisitions"]
+    Buy["Marketplace Buyer"]
+    Soc["Social Media / X Manager"]
   end
-
-  style row1 fill:none,stroke:none,color:transparent
-  style row2 fill:none,stroke:none,color:transparent
-  style row3 fill:none,stroke:none,color:transparent
 ```
 
 ### The pipeline
